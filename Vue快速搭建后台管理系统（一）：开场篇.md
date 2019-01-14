@@ -24,6 +24,6 @@
 
 vue脚手架下载
 `npm/yarn install vue-cli -g`
-
+![](https://github.com/PolarisJack/fastVuePortal/blob/dev/static/images/vue-cli.png)
 初始化脚手架
 `vue init`
