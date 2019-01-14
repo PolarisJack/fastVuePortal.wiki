@@ -23,7 +23,7 @@
 为了快捷和避免开发环境的诸多配置，通常我们会使用脚手架去开启我们的项目，简单几行命令，我们就能生成一个模板。
 
 vue脚手架下载
-`npm/yarn install vue-cli -g`
+`npm install -g @vue/cli-service-global`
 ![](https://github.com/PolarisJack/fastVuePortal/blob/dev/static/images/vue-cli.png)
 初始化脚手架
-`vue init`
+`vue create 项目名称`
